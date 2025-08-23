@@ -1,5 +1,5 @@
 # bedrock-redshift-chatbot
-Simple RAG chatbot using a Bedrock Knowledge Base querying a Redshift Serverless database. A Websocket API is used instead of a typical REST API due longer queries reaching to the 29s timeout limit.
+Simple RAG chatbot using a Bedrock Knowledge Base querying a Redshift Serverless database. A Websocket API is used instead of a typical REST API due to longer queries reaching the 29s timeout limit.
 
 ## Solution Overview
 1. S3 Bucket Setup
