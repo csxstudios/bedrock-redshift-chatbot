@@ -1,0 +1,142 @@
+#chat2 .form-control {
+    border-color: transparent;
+}
+
+#chat2 .form-control:focus {
+    border-color: transparent;
+    box-shadow: inset 0px 0px 0px 1px transparent;
+}
+
+.divider:after,
+.divider:before {
+    content: "";
+    flex: 1;
+    height: 1px;
+    background: #eee;
+}
+
+.bg-ai {
+    background-color: #f5f6f7;
+}
+
+svg {
+    height: 3em;
+}
+
+#metadata-source {
+    display: none;
+}
+
+#loader circle:nth-of-type(1) {
+    opacity: 0.35;
+    animation: fade 0.7s cubic-bezier(0.39, 0.58, 0.57, 1) 0s infinite alternate-reverse;
+}
+
+#loader circle:nth-of-type(2) {
+    opacity: 0.35;
+    animation: fade 0.7s cubic-bezier(0.39, 0.58, 0.57, 1) 0.4s infinite alternate-reverse;
+}
+
+#loader circle:nth-of-type(3) {
+    opacity: 0.35;
+    animation: fade 0.7s cubic-bezier(0.39, 0.58, 0.57, 1) 0.8s infinite alternate-reverse;
+}
+
+#loader circle:nth-of-type(4) {
+    -webkit-animation: expandBigger 0.5s infinite alternate 0.4s;
+    animation: expandBigger 0.5s infinite alternate 0.4s;
+}
+
+#loader circle:nth-of-type(5) {
+    -webkit-animation: expandTiny 0.5s infinite alternate;
+    animation: expandTiny 0.5s infinite alternate;
+}
+
+#loader path {
+    -webkit-animation: expandBiggest 1s linear infinite alternate;
+    animation: expandBiggest 1s linear infinite alternate;
+}
+
+@-webkit-keyframes fade {
+    from {
+        opacity: 1;
+    }
+
+    to {
+        opacity: 0.45;
+    }
+}
+
+@keyframes fade {
+    from {
+        opacity: 1;
+    }
+
+    to {
+        opacity: 0.45;
+    }
+}
+
+@-webkit-keyframes expandTiny {
+    from {
+        transform: scale(1);
+    }
+
+    to {
+        transform: translate(4.1px, -7.48px) scale(1.1);
+    }
+}
+
+@keyframes expandTiny {
+    from {
+        transform: scale(1);
+    }
+
+    to {
+        transform: translate(4.1px, -7.48px) scale(1.1);
+    }
+}
+
+@-webkit-keyframes expandBigger {
+    from {
+        transform: scale(1);
+    }
+
+    to {
+        transform: translate(2.52px, -6.26px) scale(1.1);
+    }
+}
+
+@keyframes expandBigger {
+    from {
+        transform: scale(1);
+    }
+
+    to {
+        transform: translate(2.52px, -6.26px) scale(1.1);
+    }
+}
+
+@-webkit-keyframes expandBiggest {
+    from {
+        transform: scale(1);
+    }
+
+    to {
+        transform: translate(-0.525px, -0.9487500191px) scale(1.025);
+    }
+}
+
+@keyframes expandBiggest {
+    from {
+        transform: scale(1);
+    }
+
+    to {
+        transform: translate(-0.525px, -0.9487500191px) scale(1.025);
+    }
+}
+
+#loading {
+    top: -3.5em;
+}

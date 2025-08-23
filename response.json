@@ -1,0 +1,58 @@
+{
+    "statusCode": 200,
+    "headers": {
+        "Access-Control-Allow-Origin": "*"
+    },
+    "response": "The total number of awards in the database is 596,023.",
+    "raw": {
+        "ResponseMetadata": {
+            "RequestId": "1c39ba01-1722-4ab8-aedb-1ca527a42547",
+            "HTTPStatusCode": 200,
+            "HTTPHeaders": {
+                "date": "Thu, 21 Aug 2025 21:50:23 GMT",
+                "content-type": "application/json",
+                "content-length": "514",
+                "connection": "keep-alive",
+                "x-amzn-requestid": "1c39ba01-1722-4ab8-aedb-1ca527a42547"
+            },
+            "RetryAttempts": 0
+        },
+        "citations": [
+            {
+                "generatedResponsePart": {
+                    "textResponsePart": {
+                        "span": {
+                            "end": 53,
+                            "start": 0
+                        },
+                        "text": "The total number of awards in the database is 596,023."
+                    }
+                },
+                "retrievedReferences": [
+                    {
+                        "content": {
+                            "row": [
+                                {
+                                    "columnName": "total awards",
+                                    "columnValue": "596023",
+                                    "type": "LONG"
+                                }
+                            ],
+                            "type": "ROW"
+                        },
+                        "location": {
+                            "sqlLocation": {
+                                "query": "SELECT COUNT(*) AS \"Total awards\" FROM public.usas;"
+                            },
+                            "type": "SQL"
+                        }
+                    }
+                ]
+            }
+        ],
+        "output": {
+            "text": "The total number of awards in the database is 596,023."
+        },
+        "sessionId": "8e2ffcf5-5b66-4555-a7b2-d9187a8236a0"
+    }
+}

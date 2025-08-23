@@ -1,0 +1,1 @@
+COPY dev.public.usas FROM 's3://S3_BUCKET_NAME_GOES_HERE' IAM_ROLE 'arn:aws:iam::123456:role/service-role/AmazonRedshift-CommandsAccessRole' FORMAT AS CSV DELIMITER ',' QUOTE '"' IGNOREHEADER 1 REGION AS 'us-east-1' JOB CREATE usas_s3_autocopy_job AUTO ON;
